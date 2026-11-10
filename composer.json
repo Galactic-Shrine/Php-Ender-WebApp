@@ -1,0 +1,13 @@
+{
+  "name": "ender/webapp",
+  "description": "Standard Ender web distribution; Odyssey TE is the default rendering engine.",
+  "type": "metapackage",
+  "license": "BSD-3-Clause",
+  "require": {
+    "php": "^8.4",
+    "ender/framework": "^0.1",
+    "ender/webapp-bundle": "^0.1",
+    "ender/odyssey-bridge": "^0.1",
+    "galactic-shrine/odyssey": "^0.1"
+  }
+}
