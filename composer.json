@@ -6,7 +6,7 @@
   "require": {
     "php": "^8.4",
     "ender/framework": "^0.1",
-    "ender/webapp-bundle": "^0.1",
+    "ender/webapp-bundle": "^0.1.0-alpha.18",
     "ender/odyssey-bridge": "^0.1",
     "galactic-shrine/odyssey": "^0.1"
   }
